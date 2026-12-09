@@ -1,0 +1,2 @@
+Gemfile linguist-detectable=true
+*.scss linguist-detectable=true
