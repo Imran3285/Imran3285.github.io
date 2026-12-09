@@ -13,6 +13,9 @@ linkedin_username: imran00286
 
 # Additional Links
 additional_links:
+  - title: "+92 303 4274502"
+    icon: fas fa-phone
+    url: "tel:+923034274502"
   - title: "Lahore, Pakistan · Open to relocation"
     icon: fas fa-location-dot
     url: "https://www.linkedin.com/in/imran00286/"
