@@ -1,0 +1,158 @@
+# Site Configuration
+repository: Imran3285/Imran3285.github.io
+version: 2
+
+# Personal Info
+name: "Muhammad Imran"
+title: "Data Scientist | SQL, Python, Power BI, Machine Learning"
+email: "m.imran88222@gmail.com"
+
+# Social Media Links
+github_username: Imran3285
+linkedin_username: imran00286
+
+# Additional Links
+additional_links:
+  - title: "Lahore, Pakistan · Open to relocation"
+    icon: fas fa-location-dot
+    url: "https://www.linkedin.com/in/imran00286/"
+
+# About Section
+about_content: |
+  I'm a data scientist with an MSc in Data Science for Business from the University of Stirling and a background in Electrical Engineering. Most of my day-to-day work is SQL, data quality and reporting. At LUMS I look after a 44,000+ record alumni database, answer data requests from departments across the university and present the results to senior management. Outside work I build projects on public data, mostly in healthcare and transport, and I'm keen to use data and AI to help health services plan better.
+
+# Resume Content Sections
+content:
+  - title: Education
+    layout: list
+    content:
+      - title: "University of Stirling"
+        sub_title: "MSc Data Science for Business"
+        caption: "Jan 2025 - Jan 2026"
+        quote: "Grade: Merit"
+        description: |
+          **Core Modules:** Business Analytics, Representing & Manipulating Data, Business Consulting, Statistics with R, Applied Machine Learning, Innovation Management.
+
+          **Dissertation:** Leveraging Data Science to Support Green Transitions and Electrification in Scotland. Found that 75% of EV chargers were AC, a clear gap in DC rapid charging, and that Glasgow's Low Emission Zone cut pollutant levels by 14% within six months.
+
+      - title: "Information Technology University (ITU), Lahore"
+        sub_title: "BSc Electrical Engineering"
+        caption: "Sep 2020 - Jun 2024"
+        quote: "CGPA: 3.04"
+        description: |
+          **Core Modules:** Applied Machine Learning, Probability and Statistics, Data Structures and Algorithms, Object Oriented Programming, Software Engineering, Linear Algebra, Digital Signal Processing.
+
+          **Final Year Project:** Intelligent Aerial Manipulator for Dynamic Object Interaction, a remote-controlled aerial manipulator with a range of up to 800 m and payloads of up to 10 kg.
+
+  - title: Projects
+    layout: list
+    content:
+      - title: "Irish Hospital Waiting List Analysis & Forecasting"
+        sub_title: "Python, pandas, scikit-learn, Random Forest, NTPF Open Data"
+        caption: "Nov 2026"
+        description: |
+          A look at how Irish hospital waiting lists have changed since 2021, measured against national targets, with a forecast of where they are heading.
+
+          * Analysed 65 months of National Treatment Purchase Fund data across Irish hospitals and specialties.
+          * Found the outpatient list grew 10.5% in a year to a record 692,524, while the share waiting over 12 months fell from 43% to 18%. Waits are shorter, but more patients are joining than being seen.
+          * Identified Orthopaedics as the longest list (85,258) and Beaumont Hospital as having the most outpatients waiting.
+          * Built a Random Forest model that forecasts the list 6 months ahead with 0.49% average error, half that of a simple baseline.
+
+          <br><strong>Source Code:</strong> [GitHub](https://github.com/Imran3285/irish-hospital-waiting-list-analysis)
+
+      - title: "LUMS Alumni SQL Reporting"
+        sub_title: "T-SQL, Azure SQL Database, Data Quality"
+        caption: "Jul 2026 - Present"
+        description: |
+          An anonymised version of the SQL work I do at LUMS, from loading and cleaning the data to answering real requests from across the university.
+
+          * Handled 100+ data requests from the Vice Chancellor's Office, academic schools, the planning office and Development, with 22 featured in the repo.
+          * Every answer is checked so totals reconcile and every exclusion is explained before it goes to senior management.
+          * No personal data in the repo; views are designed to share only what each request needs.
+
+          <br><strong>Source Code:</strong> [GitHub](https://github.com/Imran3285/lums-alumni-SQL-reporting)
+
+      - title: "Nextbike Stirling Demand Analysis"
+        sub_title: "Uniforce Scotland | Python, Power BI, Time-Series, Geospatial Analysis"
+        caption: "Oct 2025 - Jan 2026"
+        description: |
+          * Analysed 140,689 bike-share trips (2018–2023) to find seasonal trends, peak hours and station-level demand.
+          * Modelled net flow by station and showed that moving 20–30 bikes before the 3–5 PM peak improves availability without buying more bikes.
+          * Supported the ROI case for Stirling's £11 million Active Travel investment. Won Sustainable Project of the Year at Edinburgh Napier University.
+
+          <br><strong>Source Code:</strong> [GitHub](https://github.com/Imran3285/nextbike-demand-analysis)
+
+      - title: "Sales Forecasting & Automation for Chilos Burger"
+        sub_title: "Consultancy Project | Python, Random Forest, Zapier"
+        caption: "Oct 2025 - Feb 2026"
+        description: |
+          * Worked with the owner to analyse 14 months of daily sales, bills and inventory. Tuesday was the quietest day, Friday to Sunday the busiest, and weather moved sales noticeably.
+          * Built a model to forecast daily sales, orders and item quantities for budget, staff and stock planning.
+          * Automated payroll, the POS system and low-stock reordering with Zapier. Helped lift profit margin to 14%, with about £2,500 a month in extra revenue potential.
+
+      - title: "Telecom Customer Targeting: ML Model & API"
+        sub_title: "Python, scikit-learn, FastAPI"
+        description: |
+          * Built a classification model to pick the customers most likely to respond to a campaign, selected on ROC-AUC, with about 65% precision in the target segment.
+          * Deployed the model as a FastAPI service so new customers can be scored on request.
+
+          <br><strong>Source Code:</strong> [Model](https://github.com/Imran3285/telecom-marketing-ML) · [API](https://github.com/Imran3285/customer-targeting-api-fastapi)
+
+      - title: "JCPenney Retail Analytics"
+        sub_title: "Python, Segmentation, Sentiment Analysis, Clustering"
+        description: |
+          * Analysed 39,063 customer reviews and 7,982 products to build a board-level story on customers, products and sentiment.
+
+          <br><strong>Source Code:</strong> [GitHub](https://github.com/Imran3285/jcpenney-retail-analytics)
+
+  - title: Professional Experience
+    layout: list
+    content:
+      - title: "Lahore University of Management Sciences (LUMS)"
+        sub_title: "Alumni Relations Associate, Office of Advancement"
+        caption: "Jun 2026 - Present"
+        description: |
+          * Own the alumni database of 44,000+ records and keep programme, graduation year, contact and engagement data accurate and consistent, handling confidential personal data carefully.
+          * Write SQL queries for requests from the Vice Chancellor's Office, academic schools and senior management, from reunion and gala guest lists to shortlisting alumni for international delegations and ambassador visits.
+          * Clean, validate and deduplicate records, and fill gaps through LinkedIn, company websites and direct outreach, reconciling data across the CRM, database and Excel master sheets.
+          * Segment alumni by industry, seniority and location and score engagement to find the right mentors, donors and speakers.
+          * Prepare management-ready reports for the Director of Advancement and use Power BI and AI tools to automate repetitive work, including the Alumni Smart Card workflow.
+          * Led requirements gathering with alumni, IT and internal teams and wrote the Requirements Specification for LUMS Connect, the alumni portal.
+
+      - title: "Brand Spectrum"
+        sub_title: "Talent Acquisition Specialist (Part-time)"
+        caption: "Oct 2026 - Present"
+        description: |
+          * Run full-cycle recruitment for senior roles including COO, Chief of Staff and PR Manager, working directly with the CEO.
+          * Turn client job descriptions into clear KPIs and score every candidate against them, so shortlists are consistent and easy to defend.
+          * Build client dashboards showing KPI scores, skill gaps and hiring progress, using AI tools to speed up screening and outreach.
+
+      - title: "Victoria Solutions, London"
+        sub_title: "Data Science & AI Intern"
+        caption: "Aug 2025 - Sep 2025"
+        description: |
+          * Delivered 4 data and AI projects, including reporting automation and AI-powered text analysis.
+          * Cleaned and prepared raw data, turned it into executive dashboards and presented the results to senior stakeholders.
+
+          <br><strong>Projects:</strong> [GitHub](https://github.com/Imran3285/Internship-projects)
+
+  - title: Technical Skills
+    layout: text
+    content: |
+      **Data Analysis:** SQL, Python (pandas, NumPy, scikit-learn), R (tidyverse, ggplot2), Advanced Excel, EDA, Statistics.<br>
+      **Business Intelligence:** Power BI (DAX, Power Query), Tableau, Dashboards, KPI Reporting, Data Modelling.<br>
+      **Machine Learning:** Random Forest, Regression, Neural Networks, Forecasting, Predictive Modelling, NLP.<br>
+      **Data Management:** Data Quality, Validation, Deduplication, Data Governance, CRM Data, SQL Server, Azure SQL, MySQL.<br>
+      **Cloud & Tools:** Microsoft Azure, Microsoft Fabric, Git & GitHub, Jupyter, FastAPI, Zapier, Claude, ChatGPT.
+
+  - title: Certifications
+    layout: text
+    content: |
+      Generative AI for Data Science (Microsoft) · Statistics for Data Science with Python (IBM) · Mastering Advanced SQL Queries (Coursera) · McKinsey.org Forward Program (McKinsey & Company) · My Stirling Postgraduate Award (University of Stirling)
+
+# --- Build Settings ---
+remote_theme: sproogen/modern-resume-theme
+darkmode: true
+plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
